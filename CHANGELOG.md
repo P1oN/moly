@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.1.8 · 2026-12-30
+
+### Improved
+
+- **The star question gives the star from every GitHub account you tick, with one click.**
+- You can hold and reorder the goals of one project while Moly opens a pull request in another.
+- The Copy of an earlier piece of a reply is a small icon beside it and no longer covers the text below.
+- The preview finds the address of a dev server that an agent wrote in bold, in italics or in a table.
+- The sidebar is quicker with many sessions.
+
+### Fixed
+
+- **Undoing a reply keeps the files that git ignored before it, such as .env, even if the agent changed .gitignore.**
+- **Messages waiting in a chat go along when it continues on another agent.**
+- **If an agent renames or deletes its branch while it fixes a pull request, Moly no longer deletes that pull request’s branch on GitHub.**
+- A project’s merge policy covers more ways to merge with gh.
+- When Moly shows the settings of an agent, it hides more kinds of GitHub and Linear tokens.
+- Moly recognizes GitHub projects connected over SSH on port 443, so you can send their finished tasks as pull requests.
+- A plan is checked again after the planner revises it, so the goal goes on.
+- The second check of a fixed remark runs once and ends with one clear answer.
+- Pictures from MCP tools show even if the result starts with an empty line.
+
 ## 0.1.7 · 2026-12-27
 
 ### New
